@@ -1,9 +1,10 @@
 import axios from "axios";
+import { TMDB_API_KEY } from "../config";
 
 const movieDB = axios.create({
     baseURL:"https://api.themoviedb.org/3/movie",
     params:{
-        api_key:'a747805b7c4ff3e6721be614328097e6',
+        api_key: TMDB_API_KEY,
         language:'pt-BR'
     }
 })
